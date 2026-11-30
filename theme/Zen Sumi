@@ -1,0 +1,41 @@
+# Zen Sumi（墨）— 墨の地に生成りの文字。夜や暗い部屋のための、Zen Shiro と対になるテーマ
+#
+# 設計の考え方は Zen Shiro と同じ（README の参考文献を参照）。
+# - 真っ黒の地に真っ白の文字は眩しく、文字がにじんで見える（ハレーション）。
+#   地は少し温かい墨色、文字は生成りにして、コントラストを 11:1 前後に抑える。
+# - 暗い地では、コントラストが下がると読む速さの個人差が大きくなる（齋藤 2021）。
+#   そのため、文字に使う色は明るい地よりも余裕を持たせて 5:1 以上にする。
+# - 強い色は 1 か所だけ。朱（1・9）はエラー・削除・Claude の色・カーソルに限る。
+#
+# Claude Code では /theme →「Dark mode (ANSI colors only)」と組み合わせる。
+#
+# 7 と 15 は、暗い地でも Claude Code が背景に使う（7 は自分の発言の背景と入力欄の枠、15 はコマンド出力の背景）。
+# 端末の慣習どおり明るい灰色にすると、発言だけが明るく塗られて読みにくい。
+# そこで地より一段だけ明るい墨色にする（7 は枠が見えるよう地との差 1.6:1、15 は 1.15:1）。
+
+background = #1c1c1a
+foreground = #d6d2c8
+cursor-color = #e0775a
+cursor-text = #1c1c1a
+selection-background = #3a3d3b
+selection-foreground = #d6d2c8
+
+palette = 0=#3a3936
+palette = 1=#e0735a
+palette = 2=#8fb48a
+palette = 3=#c9b06a
+palette = 4=#84a0c2
+palette = 5=#d0a8c6
+palette = 6=#86bcb8
+palette = 7=#403f3b
+palette = 8=#8e8b83
+palette = 9=#e07c5c
+palette = 10=#a3c49e
+palette = 11=#d8c07c
+palette = 12=#99b4d4
+palette = 13=#dcb8d3
+palette = 14=#9ccbc7
+palette = 15=#282825
+
+minimum-contrast = 3
+adjust-cell-height = 15%

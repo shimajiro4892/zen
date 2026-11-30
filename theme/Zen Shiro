@@ -1,0 +1,40 @@
+# Zen Shiro（白）— 白砂の地に墨の文字。色を減らし、朱は「いま見るべきもの」だけに使う
+#
+# 設計の考え方（出典は README の参考文献）
+# - 色を絞る。地と文字は、わずかに色味のある無彩色（真っ白・真っ黒にしない）。
+#   完全な白黒より、少し不揃いな中間色のほうが落ち着く（Jia ほか 2025 の wabi-sabi・kanso）。
+# - 強い色は 1 か所だけ。朱（1・9）はエラー・削除・Claude の色・カーソルに限る。
+#   ほかの色は彩度を抑え、色味より明るさ（L*）の差で見分けられるようにする。
+# - 「和」の記号に頼らない（許「韓国における＜Zen Style＞の展開」）。配色の軸は機能（減らす・間を取る）に置く。
+# - 文字に使う色は、すべて背景に対して 4.5:1 以上。本文は 12:1 前後で、上げすぎない。
+#
+# Claude Code では /theme →「Light mode (ANSI colors only)」と組み合わせる。
+#   0 本文 · 8 薄い文字 · 9 Claude の色 · 4 許可・候補 · 1/2 削除/追加・失敗/成功
+#   3 警告 · 5 スキル · 6 計画モード · 7 自分の発言の背景・入力欄の枠 · 15 コマンド出力の背景
+
+background = #f1f0ec
+foreground = #2b2a28
+cursor-color = #b8442c
+cursor-text = #f1f0ec
+selection-background = #d9dcd8
+selection-foreground = #2b2a28
+
+palette = 0=#2b2a28
+palette = 1=#bc4430
+palette = 2=#355a37
+palette = 3=#5e4e19
+palette = 4=#2f4f70
+palette = 5=#8a547e
+palette = 6=#2e6466
+palette = 7=#c1bdb3
+palette = 8=#6a6964
+palette = 9=#b5482a
+palette = 10=#3e6440
+palette = 11=#6c5a22
+palette = 12=#3a5c80
+palette = 13=#8d5783
+palette = 14=#387174
+palette = 15=#e4e2dc
+
+minimum-contrast = 3
+adjust-cell-height = 15%
