@@ -20,7 +20,7 @@
 リポジトリを取ってきて、`install.sh` を実行します。テーマとサイドバーを置き、cmux で選ぶところまで行います。
 
 ```sh
-git clone <このリポジトリの URL> ~/DEV/zen
+git clone https://github.com/shimajiro4892/zen.git ~/DEV/zen
 cd ~/DEV/zen
 ./install.sh
 ```
